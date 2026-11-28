@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6233",
+    "channel": "open_source_friend",
+    "text": "VulnDogЭто локальный прокси-сервер, предназначенный для пассивного мониторинга HTTP-трафика с целью выявления потенциальных уязвимостей.Он анализирует проходящие через него запросы, сопоставляя их с обширной офлайн-базой данных, содержащей около 456 тысяч записей CVE, CWE и эксплойтов.Программа не отправляет собственных запросов и не взаимодействует с облачными сервисами, обеспечивая автономную работу и конфиденциальность.VulnDog написан на Python (версия 3.11 и выше) и не требует дополнительных зависимостей, что упрощает его использование и интеграцию.Lang: Python https://github.com/Keutonim/VulnDog https://github.com/Keutonim/VulnDog================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/Keutonim/VulnDog",
+    "tg_link": "https://t.me/open_source_friend/6233",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-28T13:45:49.694206+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6232",
+    "channel": "open_source_friend",
+    "text": "ferretЭто приложение позволяет продолжать работу на любом из ваших устройств, обеспечивая синхронизацию данных через локальную сеть без необходимости в учетной записи или телеметрии.Ключевые функции включают передачу файлов и буфера обмена между устройствами, а также поддержку различных платформ, таких как Android, Linux, macOS и Windows.Приложение разработано с использованием Flutter и распространяется с открытым исходным кодом под лицензией GPL-3.0.Lang: Dart https://github.com/SoFluffyOS/ferret https://github.com/SoFluffyOS/ferret================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/SoFluffyOS/ferret",
+    "tg_link": "https://t.me/open_source_friend/6232",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-28T13:45:49.694163+00:00"
+  },
+  {
     "post_id": "open_source_friend/6231",
     "channel": "open_source_friend",
     "text": "DatumЭто инженерный ИИ-редактор, в котором искусственный интеллект (Claude Code) выполняет проектирование деталей, сборок и механизмов, а пользователь направляет процесс.Программа позволяет создавать сложные инженерные конструкции, используя естественный язык для постановки задач, таких как «корпус под эту плату с защёлкой» или «рука-манипулятор с шестью степенями свободы».Интеграция с Claude Code обеспечивает автоматизацию расчётов и симуляций, что ускоряет процесс разработки и повышает точность результатов.Lang: Python https://github.com/HelpFreedom/Datum https://github.com/HelpFreedom/Datum================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
