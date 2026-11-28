@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "ai_newz/4855",
+    "channel": "ai_newz",
+    "text": "MAGI-2 теперь генерирует полминуты видео со звукомУ нас новый open source конкурент Сиденсу. MAGI-2 выдаёт до 30 секунд в 1080p при 25 fps. Можно смешать до 20 референсов из картинок, видео и аудио, задать смену планов по таймкодам и точечно править готовый ролик.Внутри MoE-архитектура, на 480B параметров и около 28B активных. На арене в генерации из картинки со звуком MAGI-2 идёт вровень с Seedance 2.5, но по деньгам в семь раз дешевле.В API  http://Sand.ai/ Sand.ai полминуты стоят $2.40. Обещают веса полной версии и техрепорт. https://sand.ai/blog/magi-2 Анонс  https://t.me/ai_newz @ai_newz",
+    "link": "http://Sand.ai/",
+    "tg_link": "https://t.me/ai_newz/4855",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-11-28T22:38:17.173927+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6234",
+    "channel": "open_source_friend",
+    "text": "dsh-gta6Это тема оформления для DeepSeek Harness, стилизованная под Vice City из Grand Theft Auto VI.Она отображает статус выполнения задач с помощью шестизвездочной системы, аналогичной уровню розыска в GTA, где звезды загораются при запуске задачи и гаснут по завершении.В правой панели в реальном времени отображаются данные текущей сессии, предоставляя пользователю оперативную информацию о ходе работы.В нижних углах интерфейса расположены два персонажа, чьи состояния изменяются в зависимости от выполнения задач, добавляя визуальную динамику.Lang: JavaScript https://github.com/manyuemeiquqi/dsh-gta6 https://github.com/manyuemeiquqi/dsh-gta6================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/manyuemeiquqi/dsh-gta6",
+    "tg_link": "https://t.me/open_source_friend/6234",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-28T22:38:16.562929+00:00"
+  },
+  {
     "post_id": "open_source_friend/6233",
     "channel": "open_source_friend",
     "text": "VulnDogЭто локальный прокси-сервер, предназначенный для пассивного мониторинга HTTP-трафика с целью выявления потенциальных уязвимостей.Он анализирует проходящие через него запросы, сопоставляя их с обширной офлайн-базой данных, содержащей около 456 тысяч записей CVE, CWE и эксплойтов.Программа не отправляет собственных запросов и не взаимодействует с облачными сервисами, обеспечивая автономную работу и конфиденциальность.VulnDog написан на Python (версия 3.11 и выше) и не требует дополнительных зависимостей, что упрощает его использование и интеграцию.Lang: Python https://github.com/Keutonim/VulnDog https://github.com/Keutonim/VulnDog================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
