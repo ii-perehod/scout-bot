@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6237",
+    "channel": "open_source_friend",
+    "text": "Kestrel-VaultЭто локальный менеджер паролей с шифрованием, предназначенный для безопасного хранения и управления учетными данными пользователей.Программа поддерживает генерацию надежных паролей, импорт данных из CSV-файлов и интеграцию с TOTP для двухфакторной аутентификации.Использует алгоритм Argon2id для хеширования паролей и библиотеку Fernet для шифрования данных, обеспечивая высокий уровень безопасности.Разработана на Python с использованием PySide6 и Qt, что обеспечивает кроссплатформенность и удобный пользовательский интерфейс.Lang: Python https://github.com/ibra-Tuna/Kestrel-Vault https://github.com/ibra-Tuna/Kestrel-Vault================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/ibra-Tuna/Kestrel-Vault",
+    "tg_link": "https://t.me/open_source_friend/6237",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-29T22:56:30.266933+00:00"
+  },
+  {
     "post_id": "open_source_friend/6236",
     "channel": "open_source_friend",
     "text": "PadNookЭто бесплатное и открытое программное обеспечение, превращающее ваш смартфон или планшет (iPhone, iPad, Android) в сенсорную макропанель для управления Windows-компьютером.Приложение поддерживает интеграцию с OBS, Streamlabs, Twitch, Discord, Lightroom Classic и вебхуками, обеспечивая удобный доступ к часто используемым функциям.Работает в локальной сети без необходимости подключения к облаку или создания учетной записи, что гарантирует конфиденциальность и безопасность данных.Lang: C# https://github.com/AgaresFX/PadNook https://github.com/AgaresFX/PadNook================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
