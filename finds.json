@@ -1,5 +1,45 @@
 [
   {
+    "post_id": "AI_for_product_owner/1968",
+    "channel": "AI_for_product_owner",
+    "text": "🎄 Как заработать 20 000 до Нового года с помощью ИИ и готовых промптов?До Нового года остался всего месяц, а значит, сейчас самое время предложить клиентам праздничный визуал, созданный с помощью нейросетей! Мы посмотрели реальные заказы и расценки на биржах фриланса, и у нас хорошие новости.На этих услугах вы можете неплохо заработать в декабре:📸 Новогодние нейрофотосессии – от 500–1000 ₽ за заказ.Фото у нарядной елки, в заснеженном лесу, в роскошном вечернем платье или уютном свитере у камина. Без студии, фотографа и дорогих нарядов. И не нужно уговаривать мужей, успокаивать детей и гоняться за собакой. Идеальные кадры без суеты и нервов!Продавайте не только семейные фото: блогерам, экспертам и брендам тоже нужен праздничный контент для соцсетей, рекламы и новогодних акций. Им можно предложить готовый визуал без дорогих съемок и долгой подготовки.🎁 Новогодние карточки товаров – от 2000–3000 ₽ за комплект.Продавцам Wildberries и Ozon праздничное оформление товаров поможет выделиться с",
+    "link": "https://t.me/Aiforproduct_bot?start=dl-176673617894cf772dc042?utm_source=tg_channel&amp;utm_campaign=Black_friday_3011",
+    "tg_link": "https://t.me/AI_for_product_owner/1968",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-11-30T16:23:22.333203+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6240",
+    "channel": "open_source_friend",
+    "text": "scribeЭто инструмент для преобразования речи в текст в терминале, работающий локально и без использования облачных сервисов.Он позволяет получать транскрипцию аудиофайлов или URL в реальном времени с временными метками во время воспроизведения аудио.Программа работает исключительно на процессоре, обеспечивая конфиденциальность данных без необходимости подключения к интернету.Lang: Rust https://github.com/programmersd21/scribe https://github.com/programmersd21/scribe================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/programmersd21/scribe",
+    "tg_link": "https://t.me/open_source_friend/6240",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-30T16:23:19.879337+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6239",
+    "channel": "open_source_friend",
+    "text": "ChillPill-ShellЭто легковесная и функциональная динамическая панель в форме пилюли, разработанная для среды Hyprland на системах без выделенного GPU.Основные функции включают в себя центр управления с медиаплеером, переключателями Wi-Fi и уведомлений, менеджер буфера обмена с предпросмотром изображений, мини-панель с профилем пользователя, погодой, календарем и кнопками питания, а также OSD для громкости, яркости, батареи и таймера.Программа построена на основе Quickshell и QML, обеспечивая плавную работу и низкое потребление ресурсов, что делает её идеальной для устройств с интегрированной графикой.Lang: QML https://github.com/LUCKYS1NGHH/ChillPill-Shell https://github.com/LUCKYS1NGHH/ChillPill-Shell================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/LUCKYS1NGHH/ChillPill-Shell",
+    "tg_link": "https://t.me/open_source_friend/6239",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-11-30T16:23:19.879309+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6238",
+    "channel": "open_source_friend",
+    "text": "StradaOSЭто приложение для Android, предназначенное для обновления и улучшения функциональности мультимедийных систем автомобилей.Оно предоставляет удобный интерфейс с поддержкой офлайн-карт на основе OpenStreetMap, что позволяет использовать навигацию без подключения к интернету.Приложение совместимо с устройствами на Android 4.4 и выше, обеспечивая поддержку широкого спектра автомобильных головных устройств.Lang: Java https://github.com/lordnordic-debug/StradaOS https://github.com/lordnordic-debug/StradaOS================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/lordnordic-debug/StradaOS",
+    "tg_link": "https://t.me/open_source_friend/6238",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-11-30T16:23:19.879253+00:00"
+  },
+  {
     "post_id": "open_source_friend/6237",
     "channel": "open_source_friend",
     "text": "Kestrel-VaultЭто локальный менеджер паролей с шифрованием, предназначенный для безопасного хранения и управления учетными данными пользователей.Программа поддерживает генерацию надежных паролей, импорт данных из CSV-файлов и интеграцию с TOTP для двухфакторной аутентификации.Использует алгоритм Argon2id для хеширования паролей и библиотеку Fernet для шифрования данных, обеспечивая высокий уровень безопасности.Разработана на Python с использованием PySide6 и Qt, что обеспечивает кроссплатформенность и удобный пользовательский интерфейс.Lang: Python https://github.com/ibra-Tuna/Kestrel-Vault https://github.com/ibra-Tuna/Kestrel-Vault================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
