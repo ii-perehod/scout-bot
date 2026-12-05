@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6254",
+    "channel": "open_source_friend",
+    "text": "kiriЭто скрипт для оконного менеджера KWin в KDE Plasma 6, реализующий прокручиваемую тайлинговую компоновку окон в стиле niri.Он позволяет размещать окна в колонках на бесконечной горизонтальной ленте, обеспечивая плавную прокрутку и сохранение заданной ширины колонок при открытии новых окон.Скрипт является форком проекта Karousel от Peter Fajdiga и предназначен для пользователей, предпочитающих тайлинговое управление окнами с возможностью горизонтальной прокрутки.Lang: TypeScript https://github.com/SeniorMatt/kiri https://github.com/SeniorMatt/kiri================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/SeniorMatt/kiri",
+    "tg_link": "https://t.me/open_source_friend/6254",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-05T13:55:15.690643+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6253",
+    "channel": "open_source_friend",
+    "text": "memauditЭто легковесный инструмент для мониторинга использования памяти в WSL2, предоставляющий живую визуализацию в терминале.Он отображает обновляемые в реальном времени графики: круговую диаграмму использования RAM по рабочим директориям проектов, контейнерам Docker или категориям; небольшую круговую диаграмму использования подкачки; и линейную диаграмму активных процессов.Программа автоматически обновляет отображение каждую секунду, обеспечивая актуальную информацию о состоянии памяти системы.Lang: Python https://github.com/nullromo/memaudit https://github.com/nullromo/memaudit================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/nullromo/memaudit",
+    "tg_link": "https://t.me/open_source_friend/6253",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-05T13:55:15.690592+00:00"
+  },
+  {
     "post_id": "open_source_friend/6252",
     "channel": "open_source_friend",
     "text": "planTo3DЭто инструмент для преобразования 2D планов помещений в интерактивные 3D модели без использования моделей машинного обучения или больших языковых моделей.Ключевые функции включают автоматическое распознавание стен, дверей, окон и комнат из загруженного PDF-файла, возможность редактирования и добавления элементов, выбор отделочных материалов и цветов стен, а также просмотр модели в режиме от первого лица с поддержкой VR-устройств.Дополнительно программа предоставляет функции измерения расстояний, создания скриншотов и видеозаписей, а также генерации количественных ведомостей для строительных расчетов.Lang: Python https://github.com/23f2005639/planTo3D https://github.com/23f2005639/planTo3D================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
