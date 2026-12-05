@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6255",
+    "channel": "open_source_friend",
+    "text": "heartbeat-ascii-screensaverЭто лёгкий ASCII-скринсейвер и экран блокировки для Hyprland (Wayland), отображающий анимацию бьющегося анатомического сердца с пульсирующими волнами крови.Программа запускается после заданного времени бездействия, но не активируется во время воспроизведения медиа, игр или при полноэкранных окнах.Для выхода достаточно нажать любую клавишу или кликнуть мышью.Имеется опциональная функция блокировки паролем: при первом нажатии клавиши сердце разрывается, и появляется поле ввода пароля; разблокировка происходит сразу после ввода правильного пароля без необходимости нажимать Enter.Дополнительно можно включить отображение часов в любом углу экрана с выбором 12- или 24-часового формата; цифры подсвечиваются при прохождении волны.Lang: C https://github.com/datingesp-hash/heartbeat-ascii-screensaver https://github.com/datingesp-hash/heartbeat-ascii-screensaver================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/datingesp-hash/heartbeat-ascii-screensaver",
+    "tg_link": "https://t.me/open_source_friend/6255",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-05T22:52:56.061209+00:00"
+  },
+  {
     "post_id": "open_source_friend/6254",
     "channel": "open_source_friend",
     "text": "kiriЭто скрипт для оконного менеджера KWin в KDE Plasma 6, реализующий прокручиваемую тайлинговую компоновку окон в стиле niri.Он позволяет размещать окна в колонках на бесконечной горизонтальной ленте, обеспечивая плавную прокрутку и сохранение заданной ширины колонок при открытии новых окон.Скрипт является форком проекта Karousel от Peter Fajdiga и предназначен для пользователей, предпочитающих тайлинговое управление окнами с возможностью горизонтальной прокрутки.Lang: TypeScript https://github.com/SeniorMatt/kiri https://github.com/SeniorMatt/kiri================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
