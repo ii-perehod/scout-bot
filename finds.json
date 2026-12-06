@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6257",
+    "channel": "open_source_friend",
+    "text": "FFmpeg-Forge-DesktopЭто бесплатное приложение для Windows, предназначенное для конвертации видео, аудио и изображений, основанное на FFmpeg.Программа поддерживает AI-апскейлинг, шумоподавление и аппаратное ускорение с использованием GPU.Она позволяет выполнять пакетную обработку файлов и целых папок, предоставляя предварительный просмотр до и после обработки, а также отображая прогресс и оставшееся время для каждого файла.Дополнительные функции включают оптимизированное сжатие, поддержку различных форматов и кодеков, а также возможность риппинга DVD и Blu-ray дисков.Lang: C# https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop",
+    "tg_link": "https://t.me/open_source_friend/6257",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-06T14:04:07.650620+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6256",
+    "channel": "open_source_friend",
+    "text": "SyncaSynca — это клиент синхронизации, который автоматически соединяет ваши локальные папки с Google Drive.Программа работает в фоновом режиме, отслеживает изменения файлов и поддерживает их синхронизацию в реальном времени.Поддерживаются три режима синхронизации: двусторонний, только загрузка и только скачивание.В случае конфликтов файлов доступны различные стратегии разрешения, включая сохранение обеих версий или выбор более новой.Приложение является легковесным, с открытым исходным кодом и доступно для Linux и Windows.Lang: Go https://github.com/bryanrafaelbueno/Synca https://github.com/bryanrafaelbueno/Synca================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/bryanrafaelbueno/Synca",
+    "tg_link": "https://t.me/open_source_friend/6256",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-06T14:04:07.650578+00:00"
+  },
+  {
     "post_id": "open_source_friend/6255",
     "channel": "open_source_friend",
     "text": "heartbeat-ascii-screensaverЭто лёгкий ASCII-скринсейвер и экран блокировки для Hyprland (Wayland), отображающий анимацию бьющегося анатомического сердца с пульсирующими волнами крови.Программа запускается после заданного времени бездействия, но не активируется во время воспроизведения медиа, игр или при полноэкранных окнах.Для выхода достаточно нажать любую клавишу или кликнуть мышью.Имеется опциональная функция блокировки паролем: при первом нажатии клавиши сердце разрывается, и появляется поле ввода пароля; разблокировка происходит сразу после ввода правильного пароля без необходимости нажимать Enter.Дополнительно можно включить отображение часов в любом углу экрана с выбором 12- или 24-часового формата; цифры подсвечиваются при прохождении волны.Lang: C https://github.com/datingesp-hash/heartbeat-ascii-screensaver https://github.com/datingesp-hash/heartbeat-ascii-screensaver================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
