@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6258",
+    "channel": "open_source_friend",
+    "text": "termosTermOS — это быстрая, автономная, управляемая мышью среда рабочего стола, написанная на Rust, которая работает в любом современном терминальном эмуляторе или через SSH.Она предоставляет плавающие и мозаичные окна, четыре виртуальных рабочих пространства, высокоразрешаемые обои с поддержкой Unicode, встроенный магазин приложений для разработчиков и ИИ, визуальную рабочую среду для Git, живой системный монитор, многовкладочный разделенный терминал, файловый менеджер Yazi и переключаемые редакторы кода.Lang: Rust https://github.com/wolferd-wolf/termos https://github.com/wolferd-wolf/termos================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/wolferd-wolf/termos",
+    "tg_link": "https://t.me/open_source_friend/6258",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-06T23:00:02.853108+00:00"
+  },
+  {
     "post_id": "open_source_friend/6257",
     "channel": "open_source_friend",
     "text": "FFmpeg-Forge-DesktopЭто бесплатное приложение для Windows, предназначенное для конвертации видео, аудио и изображений, основанное на FFmpeg.Программа поддерживает AI-апскейлинг, шумоподавление и аппаратное ускорение с использованием GPU.Она позволяет выполнять пакетную обработку файлов и целых папок, предоставляя предварительный просмотр до и после обработки, а также отображая прогресс и оставшееся время для каждого файла.Дополнительные функции включают оптимизированное сжатие, поддержку различных форматов и кодеков, а также возможность риппинга DVD и Blu-ray дисков.Lang: C# https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
