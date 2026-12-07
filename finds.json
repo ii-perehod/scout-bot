@@ -1,5 +1,55 @@
 [
   {
+    "post_id": "AI_for_product_owner/1982",
+    "channel": "AI_for_product_owner",
+    "text": "✨ Промпт дня: образ на Новый год по имени и знаку зодиакаДо Нового года остается всего 25 дней, и уже очень хочется праздничного настроения. 🎉 Чтобы глаза заискрились в предвкушении главной ночи года, достаточно примерить роскошный праздничный образ.Фишка сегодняшнего промпта дня в том, что нейросеть сама подберет вам новогодний лук с одеждой, аксессуарами, украшениями, макияжем и укладкой, вдохновляясь энергетикой вашего имени и знаком зодиака. Можете использовать идеи ИИ как ориентир или как личного стилиста, за которым можно повторить все вплоть до мелких деталей. Ваш модный гайд будет оформлен как страница из глянцевого журнала, где вы – самая яркая звезда вечера. 🌟Копируйте промпт в комментариях 👇 и заходите в NanoBot за новогодним стилем 👉  https://t.me/ainanobot_bot?start=post_NGobraz ТЫК-ТЫК#промптдня",
+    "link": "https://t.me/ainanobot_bot?start=post_NGobraz",
+    "tg_link": "https://t.me/AI_for_product_owner/1982",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-07T16:30:37.780861+00:00"
+  },
+  {
+    "post_id": "ai_newz/4861",
+    "channel": "ai_newz",
+    "text": "Atlas достраивает 3D-сцену из одной картинкиWorld Labs  https://t.me/ai_newz/4123 уже показывали 3D-миры из одной картинки. В новом демо Atlas Viewfinder достроил заросший цех так, что по нему можно пройтись. Модель оценивает глубину и генерирует виды с новых точек, попутно додумывая то, что осталось за кадром.Дальше можно отрендерить пролёт по своей траектории или выгрузить сцену в 3D Gaussian splats вместе с мешем коллизий. Сплаты отвечают за картинку, а меш нужен, чтобы при прогулке не проходить сквозь стены. Браузерную версию такого мира можно собрать на three.js и WebGPU.Viewfinder можно пощупать в вебе. В Atlas API сборка сплатов из уже подготовленных ракурсов стоит $0.50 за черновик и $5 за версию с доработкой. https://x.com/theworldlabs/status/2128900950471684577 Демо https://atlas.worldlabs.ai/workflows/viewfinder/new Viewfinder https://worldlabs.ai/blog/atlas Как устроен Atlas https://docs.atlas.worldlabs.ai/posed-images-to-splats#choose-draft-or-refined-splats Тариф API http",
+    "link": "https://t.me/ai_newz/4123",
+    "tg_link": "https://t.me/ai_newz/4861",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-07T16:30:35.945840+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6261",
+    "channel": "open_source_friend",
+    "text": "neonstartvЭто инструмент для создания самодостаточного линейного телевидения, использующего видео из Internet Archive.Он предлагает 40 каналов с общим расписанием, обеспечивая синхронное воспроизведение на разных устройствах.Программа генерирует статический выход без сторонних зависимостей, что упрощает развертывание и использование.Lang: Python https://github.com/funstuie-bit/neonstartv https://github.com/funstuie-bit/neonstartv================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/funstuie-bit/neonstartv",
+    "tg_link": "https://t.me/open_source_friend/6261",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-07T16:30:34.934269+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6260",
+    "channel": "open_source_friend",
+    "text": "pdf2epub-aiЭто инструмент для преобразования PDF-файлов в формат EPUB3 с использованием моделей машинного обучения для обеспечения адаптивного отображения текста.Он автоматически извлекает текст и изображения из PDF, анализирует структуру документа и создает рефлоуабельный EPUB с сохранением исходного форматирования.Инструмент поддерживает обработку как текстовых, так и отсканированных PDF-файлов, используя OCR для распознавания текста в изображениях.Lang: Python https://github.com/tajirhas9/pdf2epub-ai https://github.com/tajirhas9/pdf2epub-ai================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/tajirhas9/pdf2epub-ai",
+    "tg_link": "https://t.me/open_source_friend/6260",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-07T16:30:34.934249+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6259",
+    "channel": "open_source_friend",
+    "text": "shuntЭто прокси-сервер, позволяющий перенаправлять запросы от агентов Claude Code к различным моделям машинного обучения, обеспечивая гибкость в выборе провайдера для каждого агента.Он поддерживает маршрутизацию запросов на основе идентификатора модели, сохраняя при этом неизменными остальные параметры запроса, что позволяет интегрировать различные модели без изменения существующей инфраструктуры.Встроенная поддержка таких провайдеров, как OpenAI, ChatGPT/Codex, xAI, Grok, Cursor, Kimi Code и других, позволяет легко переключаться между ними, используя уже имеющиеся подписки и учетные данные.Lang: Rust https://github.com/pleaseai/shunt https://github.com/pleaseai/shunt================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/pleaseai/shunt",
+    "tg_link": "https://t.me/open_source_friend/6259",
+    "category": "Open Source",
+    "is_free": false,
+    "found_at": "2026-12-07T16:30:34.934207+00:00"
+  },
+  {
     "post_id": "open_source_friend/6258",
     "channel": "open_source_friend",
     "text": "termosTermOS — это быстрая, автономная, управляемая мышью среда рабочего стола, написанная на Rust, которая работает в любом современном терминальном эмуляторе или через SSH.Она предоставляет плавающие и мозаичные окна, четыре виртуальных рабочих пространства, высокоразрешаемые обои с поддержкой Unicode, встроенный магазин приложений для разработчиков и ИИ, визуальную рабочую среду для Git, живой системный монитор, многовкладочный разделенный терминал, файловый менеджер Yazi и переключаемые редакторы кода.Lang: Rust https://github.com/wolferd-wolf/termos https://github.com/wolferd-wolf/termos================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
