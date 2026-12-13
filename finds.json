@@ -1,5 +1,35 @@
 [
   {
+    "post_id": "open_source_friend/6281",
+    "channel": "open_source_friend",
+    "text": "mcp-toolboxОткрытый MCP-сервер подключает ИИ-агентов, IDE и приложения к корпоративным базам данных.Готовые инструменты дают возможность изучать схемы и запрашивать данные из клиента без написания шаблонного кода.Работает в любом MCP-совместимом клиенте, включая Gemini CLI, Claude Code и Codex.Lang: Go https://github.com/googleapis/mcp-toolbox https://github.com/googleapis/mcp-toolbox================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/googleapis/mcp-toolbox",
+    "tg_link": "https://t.me/open_source_friend/6281",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-13T19:37:13.483857+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6280",
+    "channel": "open_source_friend",
+    "text": "inkstudioInk Studio — приложение для рисования, иллюстраций и комиксов с совместной работой на одном холсте в реальном времени.Оно работает офлайн без подписки и аккаунта, открывает PSD и файлы Clip Studio и сохраняет в PSD для переноса в другие программы.Приложение доступно только на Windows 10 и 11.Lang: TypeScript https://github.com/praisesora/inkstudio https://github.com/praisesora/inkstudio================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/praisesora/inkstudio",
+    "tg_link": "https://t.me/open_source_friend/6280",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-13T19:37:13.483831+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6279",
+    "channel": "open_source_friend",
+    "text": "ytm-rsКлиент YouTube Music для Windows, macOS и Linux открывает музыку, библиотеку и поиск без браузера внутри.Караоке-лирии подсвечиваются по словам, а звук можно вывести на колонки AirPlay в сети.Приложение неофициальное, изменения на стороне YouTube Music могут ломать воспроизведение, вход или тексты песен.Lang: Rust https://github.com/grapedjuice/ytm-rs https://github.com/grapedjuice/ytm-rs================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/grapedjuice/ytm-rs",
+    "tg_link": "https://t.me/open_source_friend/6279",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-13T19:37:13.483785+00:00"
+  },
+  {
     "post_id": "open_source_friend/6278",
     "channel": "open_source_friend",
     "text": "dexterDexter-1 — это модель, объединяющая зрение, язык и действия, предназначенная для управления компьютером.Она способна выполнять простые действия мышью в любом графическом интерфейсе пользователя, включая перемещение курсора, левый и правый клик, двойной клик, перетаскивание и прокрутку.Для работы модели требуется клиент, передающий поток кадров и состояний мыши, а также сервер, генерирующий предсказания модели.Весовые коэффициенты модели доступны на платформе Hugging Face.Lang: Python https://github.com/Steelman-Labs/dexter https://github.com/Steelman-Labs/dexter================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
