@@ -1,5 +1,65 @@
 [
   {
+    "post_id": "AI_for_product_owner/1991",
+    "channel": "AI_for_product_owner",
+    "text": "🎄 ✨ Новая подборка в «Базе промптов»: новогодние каникулы в МосквеНе сфотографировался – считай, не было. Но гуляя по красиво украшенному центру столицы, так легко забыть обо всем и просто наслаждаться моментом. Не переживайте, качественное фото с атмосферой праздника сделает за вас  https://t.me/ainanobot_bot?start=post_NY_Moscow NanoBot. Просто выбирайте локацию из новой подборки в «Базе» и приложите референс со своим лицом.15 портретов в самых знаковых местах Москвы уже ждут вас на обновленном сайте. Прогуляйтесь у сияющего огнями ГУМа на Красной площади, прокатитесь на коньках на катке ВДНХ, зажгите бенгальский огонь у карусели на Манежной или встречайте морозный рассвет на набережной у Кремля. И все это не выходя из дома!Забрать волшебные новогодние фоточки 👉  https://bazapromptov.ru/collections/novogodnie-kanikuly-v-moskve-ab9f?utm_source=tg_channel&amp;utm_campaign=NY_Moscow ТЫК-ТЫК",
+    "link": "https://t.me/ainanobot_bot?start=post_NY_Moscow",
+    "tg_link": "https://t.me/AI_for_product_owner/1991",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-14T21:50:23.835265+00:00"
+  },
+  {
+    "post_id": "ai_newz/4871",
+    "channel": "ai_newz",
+    "text": "OpenAI показали Skydive — новый Computer UseОн на порядок быстрее чем раньше — в 17-26x, в зависимости от режима. Для того чтобы достигнуть такой скорости OpenAI пришлось перестроить весь стак, чтобы модель одновременно могла и видеть и слышать и совершать действия. Скорость реакции упала до 300мс, по лайвстриму могу сказать что ощущается как магия. Доступно пока что только Pro пользователям на masOS (ЕС, Британию и Швейцарию прокатили) 5-25 часов в неделю в зависимости от тарифа.А ещё компания под шумок решила объединить ChatGPT и Work, в том числе это касается лимитов. Тоже пока что только для Pro пользователей.  https://openai.com/index/meet-skydive/ https://openai.com/index/meet-skydive/ https://t.me/ai_newz @ai_newz",
+    "link": "https://openai.com/index/meet-skydive/",
+    "tg_link": "https://t.me/ai_newz/4871",
+    "category": "ИИ",
+    "is_free": false,
+    "found_at": "2026-12-14T21:50:21.908762+00:00"
+  },
+  {
+    "post_id": "ai_newz/4869",
+    "channel": "ai_newz",
+    "text": "DeepSeek обновили V4.1 FlashМодель уже доступна в API, чате и в виде весов на HuggingFace. Похоже, это лучшая на данный момент открытая модель, использует меньше токенов чем прошлая версия, при этом заметно обходя её по бенчам. https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 https://t.me/ai_newz @ai_newz",
+    "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "tg_link": "https://t.me/ai_newz/4869",
+    "category": "Другое",
+    "is_free": true,
+    "found_at": "2026-12-14T21:50:21.908711+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6284",
+    "channel": "open_source_friend",
+    "text": "context-modeЭто плагин, который минимизирует попадание вывода инструментов в окно кода ассистента и сохраняет все данные локально на вашем устройстве.Например, когда ассистент обрабатывает более миллиона байт JSON, в контекст попадает лишь 393 байта ответа — экономия достигает 99,96%.Для командного режима плагин требует установленный Node не ниже 24.15.0; на Windows для CLI необходим Git Bash.Lang: JavaScript https://github.com/mksglu/context-mode https://github.com/mksglu/context-mode================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/mksglu/context-mode",
+    "tg_link": "https://t.me/open_source_friend/6284",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-14T21:50:20.867501+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6283",
+    "channel": "open_source_friend",
+    "text": "homedroidHomedroid превращает старый Android-смартфон в домашний сервер с файловым хранилищем, Jellyfin и фото-бэкапами без root.После установки одного APK сервер запускается и управляется через веб-панель.Требуется Android 8.0 или новее, а Immich, Home Assistant и локальный ИИ работают только на 64-битных устройствах.Lang: Kotlin https://github.com/sudiptacmd/homedroid https://github.com/sudiptacmd/homedroid================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/sudiptacmd/homedroid",
+    "tg_link": "https://t.me/open_source_friend/6283",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-14T21:50:20.867473+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6282",
+    "channel": "open_source_friend",
+    "text": "rduiПесочница запускает на GPU браузера реакции-диффузии, где пятна делятся, волны закручиваются спиралями, а дым вьётся лентами.Кистью можно вносить химию, ставить стены и толкать жидкости, выбрав одно из более сотни правил прямо во время симуляции.Для работы нужен браузер с WebGPU, лучше всего свежие Chrome или Edge на десктопе или Android.Lang: TypeScript https://github.com/danwills/rdui https://github.com/danwills/rdui================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/danwills/rdui",
+    "tg_link": "https://t.me/open_source_friend/6282",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-14T21:50:20.867432+00:00"
+  },
+  {
     "post_id": "open_source_friend/6281",
     "channel": "open_source_friend",
     "text": "mcp-toolboxОткрытый MCP-сервер подключает ИИ-агентов, IDE и приложения к корпоративным базам данных.Готовые инструменты дают возможность изучать схемы и запрашивать данные из клиента без написания шаблонного кода.Работает в любом MCP-совместимом клиенте, включая Gemini CLI, Claude Code и Codex.Lang: Go https://github.com/googleapis/mcp-toolbox https://github.com/googleapis/mcp-toolbox================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
