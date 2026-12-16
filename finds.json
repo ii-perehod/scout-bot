@@ -1,5 +1,55 @@
 [
   {
+    "post_id": "ai_newz/4874",
+    "channel": "ai_newz",
+    "text": "MWS Cloud заняла первое место в рейтинге российских провайдеров инференса открытых LLM, набрав 22,85 балла из 30В TAdviser решили сравнить российские сервисы, которые позволяют работать с LLM через API без развёртывания на своём железе. В выборку попали шесть провайдеров с собственной инфраструктурой в России и оплатой за токены.Оценивали в том числе выбор LLM общего назначения, их стоимость и функциональность. В MWS GPT Model Hub это GLM-5.3, DeepSeek-V4.1-Flash, Qwen3.6-35B-A3B, Gemma-4-31B-IT, GPT-OSS-120B и Kimi-K2.6. За полноту AI-платформы компания получила максимум баллов. Для RAG есть два эмбеддера и два реранкера, для работы с аудио — whisper-large-v3 и qwen3-asr-1.7b для распознавания речи и qwen3-tts-12hz-1.7b-custom-voice для синтеза. Ещё в Preview доступна decision-модель clef-flash. Что касается экономики инференса, цены сравнивали с учётом возможностей моделей, тарифов кеширования и ночного режима. В категории LLM на 40–500B параметров у сервиса самые выгодные условия ср",
+    "link": "https://t.me/ai_newz",
+    "tg_link": "https://t.me/ai_newz/4874",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-16T15:42:41.692953+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6292",
+    "channel": "open_source_friend",
+    "text": "pirateface_cliКонсольная утилита Pirate Face скачивает модели с Hugging Face по BitTorrent от сидеров проекта.После установки transformers и diffusers грузят файлы из роя, а при неудаче загрузка идёт с Hugging Face как обычно.Файлы сверяются с SHA-256 из Hugging Face, для работы нужен Python 3.12 или 3.13.Lang: Python https://github.com/pirateface/pirateface_cli https://github.com/pirateface/pirateface_cli================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/pirateface/pirateface_cli",
+    "tg_link": "https://t.me/open_source_friend/6292",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-16T15:42:40.416909+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6291",
+    "channel": "open_source_friend",
+    "text": "superglassЭто программа для создания архитектурных схем, которая помогает визуально исследовать систему и находить узкие места под нагрузкой.Можно нарисовать диаграмму в браузере и переключить ее в 3D для более наглядного анализа структуры.На данный момент приложение протестировано только на Linux с Node.js 26, и интерфейс команд, API и формат файлов пока не окончательны.Lang: TypeScript https://github.com/royosherove/superglass https://github.com/royosherove/superglass================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/royosherove/superglass",
+    "tg_link": "https://t.me/open_source_friend/6291",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-16T15:42:40.416894+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6290",
+    "channel": "open_source_friend",
+    "text": "В кaтaлог  https://tglink.io/d061fe2709718d?erid=2W5zFHjUCtJ Immers Foundatiоn Моdelѕ дοбaвлeнa  https://tglink.io/5c33c48605cb92?erid=2W5zFHjUCtJ Qwen4-35Β-Α3Β.︌ Этο MoE-модeль,︋ aктивиpующая лишь 3 млрд пapaметpοв для быcтpοгο инфepeнca.︍ Для cнижения нагpузки нa VRАМ испοльзуeтcя гибриднoe внимaниe Gаtеd DеltаΝеt и Qwen Sparse Аttеntіon: KV-кэш может храниться в фoрмaте nvfр4, a значения индекcaтopa — в fp8. Taблица n-gram на 20 млpд пapaметрοв выгружаетcя в RAM на CPU.︃В іmmers.︎сlοud эти apxитектуpныe нюaнcы ужe учтeны при автοматическом пoдбоpe конфигуpaции.⁭ В публичных эндпoинтax мoдeль запущeнa с мaкcимальным контекстοм 1М тοкенoв. http://%D1%96mmers.cloud/ іmmers.cloud — пepвοe облaкo в России,‍ пpeдοставляющее Qwen4-35В-A3В бeз oгpaничeний пo длине кoнтекcта и ответa.‎ Этo делaeт её практичным выбором для кοдинга,︉ анализa дοкумeнтοв и агентных сценариeв.︃→  https://tglink.io/5c33c48605cb92?erid=2W5zFHjUCtJ Работать c публичным эндпоинтoм→  https://tglink.io/5c33c48605cb92?e",
+    "link": "https://tglink.io/d061fe2709718d?erid=2W5zFHjUCtJ",
+    "tg_link": "https://t.me/open_source_friend/6290",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-16T15:42:40.416873+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6289",
+    "channel": "open_source_friend",
+    "text": "backuparrBackuparr по расписанию создаёт зашифрованные резервные копии self-hosted приложений вроде Radarr, Plex, Pi-hole и Home Assistant.Копии отправляются на локальный диск, Google Drive, OneDrive или Dropbox, восстановление большинства приложений идёт из веб-интерфейса.Образы вышли для linux/amd64 и linux/arm64.Lang: Python https://github.com/rsaturns/backuparr https://github.com/rsaturns/backuparr================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/rsaturns/backuparr",
+    "tg_link": "https://t.me/open_source_friend/6289",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-16T15:42:40.416805+00:00"
+  },
+  {
     "post_id": "AI_for_product_owner/1992",
     "channel": "AI_for_product_owner",
     "text": "🕰 Начинаем отсчёт до Нового года: наш бесплатный адвент уже открыт!Друзья, на связи Макс! 👋Наконец-то этот день настал! До главного праздника года остается совсем немного времени, и так хочется, чтобы среди декабрьской суеты появилось место для настоящего предвкушения чуда, приятных сюрпризов и теплых эмоций.❗️ С сегодняшнего дня мы запускаем наш Новогодний адвент – 11 дней, 11 секретных окошек и 11 подарков с нейросетями, которые будут радовать вас, выручать в предпраздничных делах и удивлять каждый день до 25 декабря. 💫Спойлерить содержимое будущих дней не будем, пусть это будет сюрпризом. ✨ Но внутри вас ждут действительно классные штуки для праздника, семьи, вдохновения и работы, которые можно сразу забрать и попробовать на практике.✅ Участие в Адвенте полностью бесплатное!Самое первое окошко уже открыто и ждет вас прямо сейчас. Заглядывайте, забирайте сегодняшний подарок и ловите новогоднее настроение вместе с нами! 🎄А чтобы не пропустить ни одного сюрприза и сохранить доступ ко в",
