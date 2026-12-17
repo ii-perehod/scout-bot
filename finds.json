@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6294",
+    "channel": "open_source_friend",
+    "text": "hvТерминальный гипервизор hv собирает сессии Claude Code, Codex, Gemini CLI и других агентов в общий список.Список отсортирован по тому, какой агент ждёт ответа, а закрытие окна или крышки ноутбука сессии не останавливает. Lang: Go https://github.com/Dukotah/hv https://github.com/Dukotah/hv================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/Dukotah/hv",
+    "tg_link": "https://t.me/open_source_friend/6294",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-17T11:20:11.769042+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6293",
+    "channel": "open_source_friend",
+    "text": "TeleDriveПриложение TeleDrive хранит файлы в приватном Telegram-канале на вашем аккаунте и работает на Android, Windows, Linux и macOS.Выбранные папки загружаются в канал автоматически, а видео и аудио воспроизводятся прямо оттуда с перемоткой.Понадобятся аккаунт Telegram и собственные API-ключи с  http://my.telegram.org/ my.telegram.org, а сборка для macOS есть только под Apple Silicon.Lang: Kotlin https://github.com/Mahmud0808/TeleDrive https://github.com/Mahmud0808/TeleDrive================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "http://my.telegram.org/",
+    "tg_link": "https://t.me/open_source_friend/6293",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-17T11:20:11.769001+00:00"
+  },
+  {
     "post_id": "ai_newz/4875",
     "channel": "ai_newz",
     "text": "Gemini Decision 2В этом релизе самый большой скачок в сложных задачах, таких как анализ больших текстов и видео. Это всё ещё единственная decision модель с таким количеством модальностей. Кроме этого модель стала сильно быстрее — latency понизили вплоть до 120 миллисекунд. Цена не изменилась, остаётся ещё 10 центов за миллион входных токенов. Вообще поражает как быстро развилась эта ниша, Typesafe выпустили Jev 15 сентября, всего три месяца назад.А вы используете decision модели? Какие у вас юзкейсы? https://t.me/ai_newz @ai_newz",
