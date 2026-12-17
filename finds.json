@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6296",
+    "channel": "open_source_friend",
+    "text": "YouTube_Clean_ViewРасширение для настольного Chrome размывает или скрывает карточки YouTube с сексуализированными обложками, оценивая их моделью на компьютере.Чувствительность регулируется ползунком на открытой странице, а картинки не отправляются в сторонние сервисы.Проект остаётся исследовательским прототипом версии 0.1.0 и требует Chrome 148 или новее.Lang: JavaScript https://github.com/HelpFreedom/YouTube_Clean_View https://github.com/HelpFreedom/YouTube_Clean_View================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/HelpFreedom/YouTube_Clean_View",
+    "tg_link": "https://t.me/open_source_friend/6296",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-17T20:51:39.976799+00:00"
+  },
+  {
     "post_id": "open_source_friend/6294",
     "channel": "open_source_friend",
     "text": "hvТерминальный гипервизор hv собирает сессии Claude Code, Codex, Gemini CLI и других агентов в общий список.Список отсортирован по тому, какой агент ждёт ответа, а закрытие окна или крышки ноутбука сессии не останавливает. Lang: Go https://github.com/Dukotah/hv https://github.com/Dukotah/hv================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
