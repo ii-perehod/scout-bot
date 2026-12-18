@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6297",
+    "channel": "open_source_friend",
+    "text": "keytremorИсследовательский проект показывает, что нажатия клавиш на MacBook можно распознать по встроенным датчикам движения без запроса разрешения.В браузерной игре можно набрать текст и увидеть, какие клавиши угадывает модель по вибрациям корпуса.Проект предназначен для проверки собственного набора текста на своём ноутбуке и выходит без гарантий и поддержки.Lang: Python https://github.com/ds-kimi/keytremor https://github.com/ds-kimi/keytremor================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/ds-kimi/keytremor",
+    "tg_link": "https://t.me/open_source_friend/6297",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-18T10:52:42.032560+00:00"
+  },
+  {
     "post_id": "open_source_friend/6296",
     "channel": "open_source_friend",
     "text": "YouTube_Clean_ViewРасширение для настольного Chrome размывает или скрывает карточки YouTube с сексуализированными обложками, оценивая их моделью на компьютере.Чувствительность регулируется ползунком на открытой странице, а картинки не отправляются в сторонние сервисы.Проект остаётся исследовательским прототипом версии 0.1.0 и требует Chrome 148 или новее.Lang: JavaScript https://github.com/HelpFreedom/YouTube_Clean_View https://github.com/HelpFreedom/YouTube_Clean_View================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
