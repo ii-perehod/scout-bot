@@ -1,5 +1,35 @@
 [
   {
+    "post_id": "ai_newz/4876",
+    "channel": "ai_newz",
+    "text": "Google выпустили Gemini 4 HeliumЭто обновлённая версия Hydrogen, с той же ценой в $1.5/$7.5 за миллион токенов. Для таких же результатов как Hydrogen, Helium использует в среднем на 40% меньше токенов. Модель доступна уже практически везде — API, AI Studio, Antigravity и чате. https://t.me/ai_newz @ai_newz",
+    "link": "https://t.me/ai_newz",
+    "tg_link": "https://t.me/ai_newz/4876",
+    "category": "ИИ",
+    "is_free": false,
+    "found_at": "2026-12-18T20:53:26.025335+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6299",
+    "channel": "open_source_friend",
+    "text": "hyperframesHyperFrames от HeyGen превращает HTML, CSS и анимации в MP4-ролики и работает как видеоредактор для людей и агентов.В приложение Studio можно загрузить свои записи и править их текстом, указанием или через агентов Claude Code и Codex.Для работы через CLI потребуются Node.js 22.19+ и FFmpeg, а браузерная версия просит вход с аккаунтом HeyGen.Lang: TypeScript https://github.com/heygen-com/hyperframes https://github.com/heygen-com/hyperframes================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/heygen-com/hyperframes",
+    "tg_link": "https://t.me/open_source_friend/6299",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-18T20:53:25.041675+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6298",
+    "channel": "open_source_friend",
+    "text": "tandemНастольный Markdown-редактор для файлов на диске, к которым Claude подключается прямо на месте.Выделяешь фрагмент, задаёшь вопрос и принимаешь правки Claude карточками рядом с текстом.Lang: TypeScript https://github.com/bloknayrb/tandem https://github.com/bloknayrb/tandem================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/bloknayrb/tandem",
+    "tg_link": "https://t.me/open_source_friend/6298",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-18T20:53:25.041627+00:00"
+  },
+  {
     "post_id": "open_source_friend/6297",
     "channel": "open_source_friend",
     "text": "keytremorИсследовательский проект показывает, что нажатия клавиш на MacBook можно распознать по встроенным датчикам движения без запроса разрешения.В браузерной игре можно набрать текст и увидеть, какие клавиши угадывает модель по вибрациям корпуса.Проект предназначен для проверки собственного набора текста на своём ноутбуке и выходит без гарантий и поддержки.Lang: Python https://github.com/ds-kimi/keytremor https://github.com/ds-kimi/keytremor================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
