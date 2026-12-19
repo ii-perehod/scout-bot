@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6302",
+    "channel": "open_source_friend",
+    "text": "DeskDiveDeskDive передаёт кадры экрана и голосовые команды выбранной вами AI-модели и выполняет клики на рабочем столе локально.Готовые сборки вышли для Linux, Windows и macOS, а модели подключаются через Ollama или любой OpenAI-совместимый API.Основная проверка идёт на Linux с X11, нативная поддержка Wayland пока остаётся в разработке.Lang: Rust https://github.com/lymvista/DeskDive https://github.com/lymvista/DeskDive================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/lymvista/DeskDive",
+    "tg_link": "https://t.me/open_source_friend/6302",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-19T19:59:26.046921+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6301",
+    "channel": "open_source_friend",
+    "text": "tttТекстовый редактор и среда разработки работают прямо в терминале одним бинарником без настройки.Поиск по проекту появляется после установки ripgrep, но базовое редактирование работает и без него.Плагины на Lua запускаются в песочнице с разрешениями, есть режимы Vim и Emacs.Lang: Go https://github.com/eugenioenko/ttt https://github.com/eugenioenko/ttt================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/eugenioenko/ttt",
+    "tg_link": "https://t.me/open_source_friend/6301",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-19T19:59:26.046880+00:00"
+  },
+  {
     "post_id": "ai_newz/4877",
     "channel": "ai_newz",
     "text": "OpenAI временно открыли Skydive Plus подписчикамСледующие две недели Plus подписчики смогут использовать Skydive по часу в неделю, без использования лимитов. А ещё Skydive теперь доступен на Windows. https://t.me/ai_newz @ai_newz",
