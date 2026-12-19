@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "ai_newz/4877",
+    "channel": "ai_newz",
+    "text": "OpenAI временно открыли Skydive Plus подписчикамСледующие две недели Plus подписчики смогут использовать Skydive по часу в неделю, без использования лимитов. А ещё Skydive теперь доступен на Windows. https://t.me/ai_newz @ai_newz",
+    "link": "https://t.me/ai_newz",
+    "tg_link": "https://t.me/ai_newz/4877",
+    "category": "Другое",
+    "is_free": true,
+    "found_at": "2026-12-19T10:24:01.887799+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6300",
+    "channel": "open_source_friend",
+    "text": "agent-hardwareИнструмент agent-hardware подключает к компьютеру эмулированные клавиатуры, камеры, микрофоны и другие устройства, которые система принимает за настоящие.Команда feed отправляет в виртуальную камеру видеофайл, и приложения видят веб-камеру, проигрывающую этот ролик.Пакет ставится на Linux, Windows и macOS, но точные бэкенды требуют разовой настройки через sudo, а в облачных песочницах работают не все устройства.Lang: Rust https://github.com/gkurt/agent-hardware https://github.com/gkurt/agent-hardware================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/gkurt/agent-hardware",
+    "tg_link": "https://t.me/open_source_friend/6300",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-19T10:24:01.056955+00:00"
+  },
+  {
     "post_id": "ai_newz/4876",
     "channel": "ai_newz",
     "text": "Google выпустили Gemini 4 HeliumЭто обновлённая версия Hydrogen, с той же ценой в $1.5/$7.5 за миллион токенов. Для таких же результатов как Hydrogen, Helium использует в среднем на 40% меньше токенов. Модель доступна уже практически везде — API, AI Studio, Antigravity и чате. https://t.me/ai_newz @ai_newz",
