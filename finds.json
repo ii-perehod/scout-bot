@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6303",
+    "channel": "open_source_friend",
+    "text": "http://Ai-Swarms.net/ Ai-Swarms.netУтилита объединяет локальные языковые модели на разных компьютерах в общую сеть без облачного сервера.К ней можно подключать Open WebUI, IDE и другие приложения через привычный OpenAI-совместимый интерфейс.Проект остаётся прототипом в активной разработке, а код распространяется по лицензии AGPL.Lang: Go https://github.com/rainer-sharp/Ai-Swarms.net https://github.com/rainer-sharp/Ai-Swarms.net================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "http://Ai-Swarms.net/",
+    "tg_link": "https://t.me/open_source_friend/6303",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-20T10:29:54.612076+00:00"
+  },
+  {
     "post_id": "open_source_friend/6302",
     "channel": "open_source_friend",
     "text": "DeskDiveDeskDive передаёт кадры экрана и голосовые команды выбранной вами AI-модели и выполняет клики на рабочем столе локально.Готовые сборки вышли для Linux, Windows и macOS, а модели подключаются через Ollama или любой OpenAI-совместимый API.Основная проверка идёт на Linux с X11, нативная поддержка Wayland пока остаётся в разработке.Lang: Rust https://github.com/lymvista/DeskDive https://github.com/lymvista/DeskDive================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
