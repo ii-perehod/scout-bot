@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6305",
+    "channel": "open_source_friend",
+    "text": "RuViewRuView — платформа WiFi-зондирования, которая превращает радиосигналы в данные о присутствии, дыхании и пульсе людей без камер.Датчики ESP32 отслеживают присутствие и движение через стены, а результаты уходят в Home Assistant или Matter-мост для умного дома.Для продвинутых функций нужен ESP32-S3 или NIC с поддержкой CSI, обычный ноутбук даёт лишь грубое обнаружение присутствия.Lang: Rust https://github.com/ruvnet/RuView https://github.com/ruvnet/RuView================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/ruvnet/RuView",
+    "tg_link": "https://t.me/open_source_friend/6305",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-20T20:22:00.744421+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6304",
+    "channel": "open_source_friend",
+    "text": "tubehausЧастный YouTube-клиент с привычной раскладкой открывает видео без аккаунта Google, рекламы и трекеров на ТВ, телефоне, ПК и iPad.Видео, поставленное на паузу на ТВ, можно продолжить на телефоне, если приложения подключены к своему серверу.Проект молодой, 2026 года, в бете и с одним разработчиком, а приложение для iOS ставится через Sideloadly или BeamIPA.Lang: JavaScript https://github.com/biolend83/tubehaus https://github.com/biolend83/tubehaus================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/biolend83/tubehaus",
+    "tg_link": "https://t.me/open_source_friend/6304",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-20T20:22:00.744373+00:00"
+  },
+  {
     "post_id": "open_source_friend/6303",
     "channel": "open_source_friend",
     "text": "http://Ai-Swarms.net/ Ai-Swarms.netУтилита объединяет локальные языковые модели на разных компьютерах в общую сеть без облачного сервера.К ней можно подключать Open WebUI, IDE и другие приложения через привычный OpenAI-совместимый интерфейс.Проект остаётся прототипом в активной разработке, а код распространяется по лицензии AGPL.Lang: Go https://github.com/rainer-sharp/Ai-Swarms.net https://github.com/rainer-sharp/Ai-Swarms.net================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
