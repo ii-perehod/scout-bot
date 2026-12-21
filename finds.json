@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "ai_newz/4880",
+    "channel": "ai_newz",
+    "text": "GPT Ada — фронтирная модель OpenAI для избранныхДоступна она пока только горстке больших компаний в рамках новой программы раннего доступа к фронтирным моделям Voyager. Модель задизайнила новый инференс стак для Kimi 3.1, который обходит лучшие существующие открытые имплементации в 3.6x, что позволило NVL72 на Blackwell тягаться с более новым Vera Rubin. С Ada один инженер в OpenAI смог за два дня создать новый JavaScript движок, который сильно лучше подходит к специфике OpenAI. Хорошо модель взаимодействует и с физическим миром — управляя роботом она играет Чайковского. Mazda модель помогла снизить сопротивление воздуха на одном из автомобилей на 9,3%. Ну а ещё модель смогла сама задизайнить RISC-V ядро и целый ноутбук. https://openai.com/index/voyager/ https://openai.com/index/voyager/ https://t.me/ai_newz @ai_newz",
+    "link": "https://openai.com/index/voyager/",
+    "tg_link": "https://t.me/ai_newz/4880",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-21T23:21:42.309224+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6308",
+    "channel": "open_source_friend",
+    "text": "openskyАгент с открытым кодом управляет рабочим столом на macOS, Windows и Linux по голосу или тексту.Он открывает приложения, находит кнопки и печатает.На Linux распознавание речи нужно настраивать самому, а облачные модели и API провайдеров оплачиваются отдельно.Lang: JavaScript https://github.com/saadkamal/opensky https://github.com/saadkamal/opensky================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/saadkamal/opensky",
+    "tg_link": "https://t.me/open_source_friend/6308",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-21T23:21:41.682724+00:00"
+  },
+  {
     "post_id": "ai_newz/4878",
     "channel": "ai_newz",
     "text": "ByteDance выкатили Seedance 2.6Нативный 4K, полминуты со звуком и до 50 референсов уже были в 2.5. В 2.6 ByteDance обещают более правдоподобное движение в быстрых сценах и более точное следование промптам. По черрипикам качество уже давно не оценить. На простых генерациях разницу тоже сходу не поймёшь. Судить остается по тому, насколько модель слушается в реальной работе. ByteDance все сложнее бороться с конкурентами. На арене   https://t.me/ai_newz/4867 HappyWan в топе, а  https://t.me/ai_newz/4855 MAGI-2 идёт вровень с Seedance 2.5 хоть и в несколько раз дешевле.2.6 доступна в Dreamina и BytePlus API. Пять секунд 16:9 без входного видео в API стоят $1.26 в 720p и $5.05 в 4K. Это примерно на 10% дороже 2.5. При этом на в 2.6 пока нет 480p. Для Flash BytePlus указала $0.51 в 720p и $1.02 в 1080p за те же пять секунд. Flash уже можно пощупать в Dreamina, а в API пока ждём. https://ai.byteplus.com/en/activity/seedance2-6 Анонс https://t.me/ai_newz @ai_newz",
