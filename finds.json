@@ -1,5 +1,45 @@
 [
   {
+    "post_id": "ai_newz/4878",
+    "channel": "ai_newz",
+    "text": "ByteDance выкатили Seedance 2.6Нативный 4K, полминуты со звуком и до 50 референсов уже были в 2.5. В 2.6 ByteDance обещают более правдоподобное движение в быстрых сценах и более точное следование промптам. По черрипикам качество уже давно не оценить. На простых генерациях разницу тоже сходу не поймёшь. Судить остается по тому, насколько модель слушается в реальной работе. ByteDance все сложнее бороться с конкурентами. На арене   https://t.me/ai_newz/4867 HappyWan в топе, а  https://t.me/ai_newz/4855 MAGI-2 идёт вровень с Seedance 2.5 хоть и в несколько раз дешевле.2.6 доступна в Dreamina и BytePlus API. Пять секунд 16:9 без входного видео в API стоят $1.26 в 720p и $5.05 в 4K. Это примерно на 10% дороже 2.5. При этом на в 2.6 пока нет 480p. Для Flash BytePlus указала $0.51 в 720p и $1.02 в 1080p за те же пять секунд. Flash уже можно пощупать в Dreamina, а в API пока ждём. https://ai.byteplus.com/en/activity/seedance2-6 Анонс https://t.me/ai_newz @ai_newz",
+    "link": "https://t.me/ai_newz/4867",
+    "tg_link": "https://t.me/ai_newz/4878",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-21T12:28:22.371488+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6307",
+    "channel": "open_source_friend",
+    "text": "raiw-source-classifyМодель на CPU определяет, сгенерировано ли изображение нейросетью, и относит его к одному из 10 провайдеров.Не является детектором SynthID. Lang: Python https://github.com/wiltodelta/raiw-source-classify https://github.com/wiltodelta/raiw-source-classify================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/wiltodelta/raiw-source-classify",
+    "tg_link": "https://t.me/open_source_friend/6307",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-21T12:28:21.318519+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6306",
+    "channel": "open_source_friend",
+    "text": "sparrowМодель на 2.72 млн параметров находит объекты 80 категорий и присваивает каждому отдельную маску.На видео она отслеживает объекты между кадрами и считает входы и выходы через заданную линию.Для установки нужен Python 3.10 или новее, работать можно на Linux, Windows и macOS.Lang: Python https://github.com/Solenvo/sparrow https://github.com/Solenvo/sparrow================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/Solenvo/sparrow",
+    "tg_link": "https://t.me/open_source_friend/6306",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-21T12:28:21.318476+00:00"
+  },
+  {
+    "post_id": "maya_pro/1428",
+    "channel": "maya_pro",
+    "text": "Агент для GrokBot в подарок 🥳🔥Продолжаем новогодний марафон подарком, сегодня  открывается 4 дверка, а заней, кто бы думалии.... Вот и узнаетеХотел поблагодарить вас за активность под постом- вы молодцы, я теперь немного ужесточил правила, стикером не отделаетесь. Но смотрите какой прогресс 😂 люблю вас - вы хорошие подписчики.Ну и хотел кое-что ещё рассказать пока держу ваше внимание, у нас сегодня  https://mayai.ru/ на платном канале в 19:00 по мск, будет один фундаментальный инструмент в который я запихал всё и теперь то всё в 1 агенте GrokBot, это агент который от регистрации и настройки хостинга до подачи заявления в РКН делает сайт сам. Конечно же  самый сок в SEO/GEO оптимизации и дизайнерский фишечках. НО тестирую я его довольно-таки давно и скажу так. Этот агент спас меня после краха Beget, после падения трафик упал на 70%-90% И выгребать из этой тёмной дыры пришлось. И сегодня я наконец увидел заветную строчку: трафик уже вышел выше октябрьской базыэто я тоже сегодня всё покаж",
+    "link": "https://mayai.ru/",
+    "tg_link": "https://t.me/maya_pro/1428",
+    "category": "SEO",
+    "is_free": false,
+    "found_at": "2026-12-21T12:28:20.194439+00:00"
+  },
+  {
     "post_id": "open_source_friend/6305",
     "channel": "open_source_friend",
     "text": "RuViewRuView — платформа WiFi-зондирования, которая превращает радиосигналы в данные о присутствии, дыхании и пульсе людей без камер.Датчики ESP32 отслеживают присутствие и движение через стены, а результаты уходят в Home Assistant или Matter-мост для умного дома.Для продвинутых функций нужен ESP32-S3 или NIC с поддержкой CSI, обычный ноутбук даёт лишь грубое обнаружение присутствия.Lang: Rust https://github.com/ruvnet/RuView https://github.com/ruvnet/RuView================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
