@@ -1,5 +1,35 @@
 [
   {
+    "post_id": "ai_newz/4885",
+    "channel": "ai_newz",
+    "text": "🔥Итак, мы пробили 100к подписчиков! Ура!В этом году 101% моего фокуса был на GenPeach AI, поэтому возможно чуть меньше получалось писать в канал, но я старался.Поэтому, спасибо вам, что читаете - это мотивирует меня продолжать делиться с вами мыслями и писать. В мире засилия нейрослопа, ваше внимание особенно ценно, и я стараюсь вас не подвести, держа планку контента на уровне.Еще, к этому случаю, бот  https://t.me/prosecco_wrapped_bot?start=ai_newz @prosecco_wrapped_bot подготовил итоги года для канала.  https://t.me/ai_newz эйай ньюз — итоги 2026💬 Слово года — fable🎯 Тема года — Релизы LLM🏆 Лучшие посты года🥇  https://t.me/ai_newz/4567 приехал пхд студент из епфл в отпуск. лежит под… — 1K реакций🥈  https://t.me/ai_newz/4404 ПАЦАНЫ, Я СЕГОДНЯ ШЕЛ ПО КОВОРКИНГУ И УВИДЕЛ… — 770 реакций🥉  https://t.me/ai_newz/4543 Anthropic рассматривают исключение Claude Code… — 744 реакцииЗабавно, что два топовых по реакциям поста – это кеки 🤪На серьезные посты вы так активно реакции ставить не хотите)",
+    "link": "https://t.me/prosecco_wrapped_bot?start=ai_newz",
+    "tg_link": "https://t.me/ai_newz/4885",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-24T21:44:02.320157+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6318",
+    "channel": "open_source_friend",
+    "text": "sixteencloudНастольный клиент SoundCloud для Linux, Windows и macOS оборачивает веб-плеер в Electron и добавляет к нему загрузку треков и офлайн-прослушивание.Скачать можно отдельный трек, плейлист, все свои лайки или текущую очередь воспроизведения, а очередь загрузок переживает перезапуск и поддерживает отмену.Сохранённые треки открываются из панели офлайн-библиотеки или трея и играют без подключения к сети, записи HLS превращаются в обычные локальные аудиофайлы.Клиент неофициальный и не связан с SoundCloud.Lang: TypeScript https://github.com/npukolno/sixteencloud https://github.com/npukolno/sixteencloud================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/npukolno/sixteencloud",
+    "tg_link": "https://t.me/open_source_friend/6318",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-24T21:44:01.359200+00:00"
+  },
+  {
+    "post_id": "maya_pro/1434",
+    "channel": "maya_pro",
+    "text": "Подарок #5 новый агент для Grok Bot Всем новогоднего настроения, правила те же, забираем свой подарок по ссылке, и не забываем посмотреть вчерашний вебинар. Так же прошу развёрнутые комментарии по агентам, помогают ли они вам решать ваши проблемы и как хорошо они справляться с задачами.Также напоминаю что скида на клуб действует до 1 января в боте  https://t.me/obablobot @obablobot ( нажимаем кнопку Кабинет)Ну и забираем агента 👉  https://mayai.ru/advent-kalendar-ii-sotrudnikov/ mayai.ru/advent-kalendar-ii-sotrudnikov",
+    "link": "https://t.me/obablobot",
+    "tg_link": "https://t.me/maya_pro/1434",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-24T21:44:00.382584+00:00"
+  },
+  {
     "post_id": "open_source_friend/6317",
     "channel": "open_source_friend",
     "text": "patzerШахматное приложение для своего сервера помогает разобрать сыгранные партии и понять, где можно было сыграть лучше.Для разбора можно загрузить публичную партию с  http://Chess.com/ Chess.com или Lichess либо вставить её запись в формате PGN.Stockfish оценивает каждый ход и показывает сильнейшие продолжения, чтобы было видно, чем можно было ответить на угрозу.Lang: TypeScript https://github.com/SikamikanikoBG/patzer https://github.com/SikamikanikoBG/patzer================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
