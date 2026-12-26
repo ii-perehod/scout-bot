@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6323",
+    "channel": "open_source_friend",
+    "text": "paraphРедактор для совместной работы над Markdown-документами на своём сервере.Соавтор в режиме предложений видит каждую правку как вставку или удаление и не может менять текст напрямую.ИИ-агент с токеном роли Suggest подключается по MCP и предлагает правки от своего имени, но не меняет текст и не одобряет документ.Код открыт под AGPL, поэтому исходники изменённой версии, запущенной как сетевой сервис, придётся открывать его пользователям.Lang: Rust https://github.com/mr-karan/paraph https://github.com/mr-karan/paraph================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/mr-karan/paraph",
+    "tg_link": "https://t.me/open_source_friend/6323",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-26T20:33:34.795724+00:00"
+  },
+  {
     "post_id": "open_source_friend/6322",
     "channel": "open_source_friend",
     "text": "buseФреймворк в пользовательском пространстве делает из файла, RAM-диска, RAID-набора или зашифрованного тома блочное устройство системы — как FUSE, но для дисков.Зашифрованный том LUKS1 или LUKS2 открывается по паролю и появляется как блочное устройство вместе с разделами внутри.Для пробы готовый образ не нужен — достаточно RAM-диска в памяти, который можно отдать виртуальной машине или другому клиенту по NBD.Lang: Rust https://github.com/guilt/buse https://github.com/guilt/buse================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
