@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6322",
+    "channel": "open_source_friend",
+    "text": "buseФреймворк в пользовательском пространстве делает из файла, RAM-диска, RAID-набора или зашифрованного тома блочное устройство системы — как FUSE, но для дисков.Зашифрованный том LUKS1 или LUKS2 открывается по паролю и появляется как блочное устройство вместе с разделами внутри.Для пробы готовый образ не нужен — достаточно RAM-диска в памяти, который можно отдать виртуальной машине или другому клиенту по NBD.Lang: Rust https://github.com/guilt/buse https://github.com/guilt/buse================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/guilt/buse",
+    "tg_link": "https://t.me/open_source_friend/6322",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-26T11:21:36.486816+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6321",
+    "channel": "open_source_friend",
+    "text": "elarisКроссплатформенный браузер на движке Ladybird с интерфейсом на Rust предлагает знакомый по Arc уклад с вертикальными вкладками, живыми превью ссылок и Split View.При переходе из другого браузера можно перенести вкладки, закладки и историю или сохранить копию боковой панели Arc, но пароли и активные сессии не переносятся.Проект в публичной бете, сборки есть для macOS на Apple Silicon и Linux, код распространяется под GPL-3.0-only.Lang: Rust https://github.com/obliqueco/elaris https://github.com/obliqueco/elaris================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/obliqueco/elaris",
+    "tg_link": "https://t.me/open_source_friend/6321",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-26T11:21:36.486762+00:00"
+  },
+  {
     "post_id": "open_source_friend/6320",
     "channel": "open_source_friend",
     "text": "FlowZipМенеджер загрузок для настольных систем, даёт заглянуть в архив ZIP до скачивания и выбрать из него только нужные файлы.Из тысячи файлов можно скачать три, архив распакуется прямо во время загрузки и сам не останется на диске.Если сервер не отдаёт части файла, заглянуть в архив заранее не выйдет, а пауза начнёт загрузку заново.При первом открытии система спросит, доверять ли программе, пока у неё нет платного сертификата подписи.Lang: Rust https://github.com/Laksii-fr/FlowZip https://github.com/Laksii-fr/FlowZip================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
