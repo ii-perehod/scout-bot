@@ -1,5 +1,35 @@
 [
   {
+    "post_id": "ai_newz/4886",
+    "channel": "ai_newz",
+    "text": "OpenAI научили Codex и ChatGPT генерить саундэффекты, голос, инструменталы, озвучивать игры и видеоДопустим, попросили вы Codex озвучить грозу в игре. Дождь заглушает всё на свете, а гром слышно одновременно со вспышкой молнии. Следующим сообщением просите сделать дождь потише, а гром задержать на пару секунд.Под это дело OpenAI обучили отдельную модель. Она генерирует по тексту звуковые эффекты, речь и инструментальную музыку. Всё это можно накладывать друг на друга в стерео. Клонировать голос и править загруженные записи пока нельзя.Потыкать можно в вебе и на десктопе с подпиской от Go. В ChatGPT нужно включить Work с повышенным уровнем рассуждений. В API пока не завезли.Кмк, очевидный мув, рано или поздно они должны были это сделать. Сейчас где-то плачет стартап по генерации звука ... https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex Как пользоваться https://deploymentsafety.openai.com/sound System Card https://t.me/ai_newz @ai_newz",
+    "link": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "tg_link": "https://t.me/ai_newz/4886",
+    "category": "ИИ",
+    "is_free": false,
+    "found_at": "2026-12-27T11:30:02.720633+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6325",
+    "channel": "open_source_friend",
+    "text": "settiЛаунчер настроек Windows с нечётким поиском находит страницу среди 220 разделов параметров и переключает 25 настроек вроде скрытых файлов, не открывая Параметры.По сочетанию Ctrl+Alt+Space открывается окно, человек печатает запрос, выбирает строку и сразу меняет значение или переходит на нужную страницу.Каждое изменение записывается в журнал, поэтому последнее откатывается через Ctrl+Z.Lang: Go https://github.com/Balanov/setti https://github.com/Balanov/setti================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/Balanov/setti",
+    "tg_link": "https://t.me/open_source_friend/6325",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-27T11:30:01.950228+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6324",
+    "channel": "open_source_friend",
+    "text": "hand-controlПриложение для macOS управляет курсором через камеру и заменяет мышь при наведении, кликах, перетаскивании и прокрутке.Открытая ладонь перед камерой запускает управление, указательный палец двигает курсор, а щипок кликает или перетаскивает объект.Во время печати или работы с трекпадом жесты игнорируются, а картинка с камеры обрабатывается на самом Mac и никуда не отправляется.Lang: Swift https://github.com/eonurk/hand-control https://github.com/eonurk/hand-control================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/eonurk/hand-control",
+    "tg_link": "https://t.me/open_source_friend/6324",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-27T11:30:01.950182+00:00"
+  },
+  {
     "post_id": "open_source_friend/6323",
     "channel": "open_source_friend",
     "text": "paraphРедактор для совместной работы над Markdown-документами на своём сервере.Соавтор в режиме предложений видит каждую правку как вставку или удаление и не может менять текст напрямую.ИИ-агент с токеном роли Suggest подключается по MCP и предлагает правки от своего имени, но не меняет текст и не одобряет документ.Код открыт под AGPL, поэтому исходники изменённой версии, запущенной как сетевой сервис, придётся открывать его пользователям.Lang: Rust https://github.com/mr-karan/paraph https://github.com/mr-karan/paraph================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
