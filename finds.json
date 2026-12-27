@@ -1,5 +1,15 @@
 [
   {
+    "post_id": "open_source_friend/6326",
+    "channel": "open_source_friend",
+    "text": "blood-browserБраузер без графического интерфейса для сбора данных с веб-страниц.Браузер принимает адрес страницы, выполняет её JavaScript и возвращает HTML, из которого можно извлечь нужные данные.Устанавливать Chrome для этого не нужно.Нативная версия для командной строки Windows x64 пока экспериментальная и требует AVX2.Lang: JavaScript https://github.com/context-dot-dev/blood-browser https://github.com/context-dot-dev/blood-browser================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/context-dot-dev/blood-browser",
+    "tg_link": "https://t.me/open_source_friend/6326",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-27T21:11:07.243984+00:00"
+  },
+  {
     "post_id": "ai_newz/4886",
     "channel": "ai_newz",
     "text": "OpenAI научили Codex и ChatGPT генерить саундэффекты, голос, инструменталы, озвучивать игры и видеоДопустим, попросили вы Codex озвучить грозу в игре. Дождь заглушает всё на свете, а гром слышно одновременно со вспышкой молнии. Следующим сообщением просите сделать дождь потише, а гром задержать на пару секунд.Под это дело OpenAI обучили отдельную модель. Она генерирует по тексту звуковые эффекты, речь и инструментальную музыку. Всё это можно накладывать друг на друга в стерео. Клонировать голос и править загруженные записи пока нельзя.Потыкать можно в вебе и на десктопе с подпиской от Go. В ChatGPT нужно включить Work с повышенным уровнем рассуждений. В API пока не завезли.Кмк, очевидный мув, рано или поздно они должны были это сделать. Сейчас где-то плачет стартап по генерации звука ... https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex Как пользоваться https://deploymentsafety.openai.com/sound System Card https://t.me/ai_newz @ai_newz",
