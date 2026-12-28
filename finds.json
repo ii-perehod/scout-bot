@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6328",
+    "channel": "open_source_friend",
+    "text": "periscopeПриложение удалённого доступа по RDP, VNC и SSH на Android, Linux и Windows с опциональным собственным сервером для подключений из любой сети.Агент на удалённой машине передаёт экран, звук, буфер обмена и файлы, а подключение открывается в любом браузере без установки.Во время сессии можно рисовать на экране лазером, пером или подсветкой, чтобы показать человеку за компьютером, что имеется в виду.Проект в публичном превью, часть функций проверена только на тестовых стендах, версий для Mac и iPhone нет.Lang: Rust https://github.com/TraceApps/periscope https://github.com/TraceApps/periscope================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/TraceApps/periscope",
+    "tg_link": "https://t.me/open_source_friend/6328",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-28T13:47:12.972505+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6327",
+    "channel": "open_source_friend",
+    "text": "dawarichВеб-приложение для самостоятельного размещения хранит историю перемещений как замена Google Timeline и подойдёт тем, кто хочет держать маршруты у себя.Старую историю из Google Maps Timeline или GPX-файла можно импортировать, и точки появятся на интерактивной карте.По накопленным данным считаются статистика по годам и месяцам и число дней в каждой стране, что пригодится, например, для налогового резидентства.Проект активно развивается, поэтому перед обновлением нужна резервная копия, а исходные данные после импорта стоит сохранить.Lang: Ruby https://github.com/Freika/dawarich https://github.com/Freika/dawarich================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/Freika/dawarich",
+    "tg_link": "https://t.me/open_source_friend/6327",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2026-12-28T13:47:12.972460+00:00"
+  },
+  {
     "post_id": "open_source_friend/6326",
     "channel": "open_source_friend",
     "text": "blood-browserБраузер без графического интерфейса для сбора данных с веб-страниц.Браузер принимает адрес страницы, выполняет её JavaScript и возвращает HTML, из которого можно извлечь нужные данные.Устанавливать Chrome для этого не нужно.Нативная версия для командной строки Windows x64 пока экспериментальная и требует AVX2.Lang: JavaScript https://github.com/context-dot-dev/blood-browser https://github.com/context-dot-dev/blood-browser================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
