@@ -1,5 +1,45 @@
 [
   {
+    "post_id": "ai_newz/4887",
+    "channel": "ai_newz",
+    "text": "Вышли веса базовой MAGI-2MAGI-2 за 16 шагов генерирует видео со звуком в 540p или 720p. Можно задать первый кадр или подкинуть картинки, видео и аудио как референсы. До 1080p картинку доводит отдельный апскейлер в API.У MoE-модели 482B параметров, из них около 27B активны на токен. Для штатного запуска в BF16 нужны восемь GPU примерно по 240 ГБ. В vLLM есть конфиги с квантами на несколько карт. Для сравнения, LTX 2.5 Fast запускается на одной с 24 ГБ.Для коммерческого использования нужна отдельная письменная лицензия, даже если компания просто тестирует модель у себя. В API секунда 1080p стоит $0,08, батчем $0,05. https://huggingface.co/sand-ai/MAGI-2 Веса https://github.com/SandAI-org/MAGI-2 Код https://platform.sand.ai/docs/model-pricing API https://x.com/SandAI_HQ/status/2137579376325886436 Анонс https://t.me/ai_newz @ai_newz",
+    "link": "https://huggingface.co/sand-ai/MAGI-2",
+    "tg_link": "https://t.me/ai_newz/4887",
+    "category": "Open Source",
+    "is_free": false,
+    "found_at": "2026-12-29T13:12:31.787915+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6332",
+    "channel": "open_source_friend",
+    "text": "archive-tvПриложение в духе ретро-спутникового ТВ превращает видео из Internet Archive в живые каналы с программой передач, меню и пультом на телефоне.Канал можно включить посреди передачи, потому что эфир привязан ко времени суток и выглядит одинаково для всех зрителей.Доступны 89 тематических каналов — от мультфильмов и фильмов до спорта и музыки.Работает на Windows, Linux и Android, но для показа нужно подключение к интернету.Lang: Dart https://github.com/dontaco2000/archive-tv https://github.com/dontaco2000/archive-tv================👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/dontaco2000/archive-tv",
+    "tg_link": "https://t.me/open_source_friend/6332",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-29T13:12:31.140005+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6331",
+    "channel": "open_source_friend",
+    "text": "📢 ИИ из каждого утюга, а как им пользоваться-то?Использовать ИИ в работе с кодом — не опция, а обязательный навык в 2027. Самое время накопить опыт управления разработкой с помощью ИИ и закрепить его в резюме.Научитесь применять нейросети на практике с бесплатным курсом  https://t.me/selectel_academy Академии Selectel. Курс подойдет для начинающих.  В результате вы получите:✔️Актуальные навыки: умение выстраивать устойчивый рабочий процесс с ИИ, писать точные инструкции и разворачивать приложения. А еще поймете, как повысить качество ответов без роста затрат на инфраструктуру.✔️Первый проект — игру, которую можно открыть в браузере и начать играть с друзьями.✔️Индивидуальный сертификат о прохождении курса по разработке с ИИ.➡️ https://stack.selectel.ru/courses/cmwywcsh200r901g02oyeigbk   https://slc.tl/mx3qc Прокачивайте практические навыки абсолютно бесплатно.Реклама. АО \"Селектел\". erid:2W5zFHPsvLJ",
+    "link": "https://t.me/selectel_academy",
+    "tg_link": "https://t.me/open_source_friend/6331",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-29T13:12:31.139980+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6330",
+    "channel": "open_source_friend",
+    "text": "MinerUКонвертер документов превращает PDF, сканы и офисные файлы в Markdown и структурированный JSON, с которыми дальше работают языковые модели и агенты.Например, отсканированный отчёт он превращает в Markdown-файл с таблицами и формулами.Разовое преобразование всех страниц идёт локально без библиотечного сервиса, а модели скачиваются при первом запуске и работают даже на CPU.У проекта собственная лицензия на основе Apache 2.0 с дополнительными условиями.Lang: Python https://github.com/opendatalab/MinerU https://github.com/opendatalab/MinerU================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
+    "link": "https://github.com/opendatalab/MinerU",
+    "tg_link": "https://t.me/open_source_friend/6330",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-29T13:12:31.139932+00:00"
+  },
+  {
     "post_id": "open_source_friend/6329",
     "channel": "open_source_friend",
     "text": "ScuroМенеджер микровиртуальных машин для Linux пригодится, когда сборку, тест или анализ подозрительного файла нужно запустить отдельно от основной системы.Для разовой задачи программа запускает переданный скрипт в новой виртуальной машине Debian, возвращает файл с результатом на хост и удаляет машину вместе с хранилищем.Каждая машина работает в изолированном процессе QEMU без виртуальной сетевой карты и общих папок, а доступ к ресурсам задаёт её политика.Первый публичный альфа рассчитан на машины Debian без GPU и требует хост x86-64 под Linux.Lang: Go https://github.com/frizzoot/Scuro https://github.com/frizzoot/Scuro================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
