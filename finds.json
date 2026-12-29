@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6329",
+    "channel": "open_source_friend",
+    "text": "ScuroМенеджер микровиртуальных машин для Linux пригодится, когда сборку, тест или анализ подозрительного файла нужно запустить отдельно от основной системы.Для разовой задачи программа запускает переданный скрипт в новой виртуальной машине Debian, возвращает файл с результатом на хост и удаляет машину вместе с хранилищем.Каждая машина работает в изолированном процессе QEMU без виртуальной сетевой карты и общих папок, а доступ к ресурсам задаёт её политика.Первый публичный альфа рассчитан на машины Debian без GPU и требует хост x86-64 под Linux.Lang: Go https://github.com/frizzoot/Scuro https://github.com/frizzoot/Scuro================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/frizzoot/Scuro",
+    "tg_link": "https://t.me/open_source_friend/6329",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2026-12-29T00:49:19.027620+00:00"
+  },
+  {
+    "post_id": "maya_pro/1435",
+    "channel": "maya_pro",
+    "text": "Сотрудник в подарок для Grok BotПродолжаем движение по нашему календарю, и перед тем как я вам отдам последний подарок (самый большой из платных) я хотел бы дать вам сотрудника который поможет вам продаться 😂. Подойдёт всем владельцам каналов на любых платформах. Также для исследования цен и рынка.Я пока слежу за тем как новая модель Грока подошла к GPT Astra 6.3 max,  при этом обогнав топовые модели Gemeni. Ох что нас ждетУсловия те же, лайк, комментарий (осознанный). Постарайтесь, я стараюсь и вы порадуйте 😁.*маленькое напоминание , цена подписки на платный канал вырастет с 1 января  https://t.me/obablobot @obablobotНу и забираем агента 👉  https://mayai.ru/advent-kalendar-ii-sotrudnikov/ mayai.ru/advent-kalendar-ii-sotrudnikov",
+    "link": "https://t.me/obablobot",
+    "tg_link": "https://t.me/maya_pro/1435",
+    "category": "Бот",
+    "is_free": false,
+    "found_at": "2026-12-29T00:49:18.413631+00:00"
+  },
+  {
     "post_id": "open_source_friend/6328",
     "channel": "open_source_friend",
     "text": "periscopeПриложение удалённого доступа по RDP, VNC и SSH на Android, Linux и Windows с опциональным собственным сервером для подключений из любой сети.Агент на удалённой машине передаёт экран, звук, буфер обмена и файлы, а подключение открывается в любом браузере без установки.Во время сессии можно рисовать на экране лазером, пером или подсветкой, чтобы показать человеку за компьютером, что имеется в виду.Проект в публичном превью, часть функций проверена только на тестовых стендах, версий для Mac и iPhone нет.Lang: Rust https://github.com/TraceApps/periscope https://github.com/TraceApps/periscope================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
