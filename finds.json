@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "AI_for_product_owner/2017",
+    "channel": "AI_for_product_owner",
+    "text": "Друзья, с Новым годом! 🥳На связи Макс! 👋 Не цифровой, а самый настоящий и аналоговый. 😉 Конечно, мы тут изучаем нейросети и активно пользуемся возможностями, которые они дают, но мое мнение – человеку всегда нужен человек. Поэтому решил записать вам поздравление без всех этих штучек.С наступающим! Мира, добра, счастья, исполнения желаний! ✨💫А сейчас желаю вам всем как следует отдохнуть, и увидимся в январе!",
+    "link": "https://t.me/AI_for_product_owner/2017",
+    "tg_link": "https://t.me/AI_for_product_owner/2017",
+    "category": "ИИ",
+    "is_free": true,
+    "found_at": "2026-12-31T12:47:47.491289+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6338",
+    "channel": "open_source_friend",
+    "text": "blood-browser-stealthБраузер для скрейпинга и автоматизации, который для посещаемых сайтов выглядит как обычный десктопный Chrome.В командной строке ему передают адрес страницы, он выполняет её JavaScript и отдаёт готовый HTML, текст, ссылки или JSON.Сходство с Chrome достигается правками в самом движке, поэтому на страницы не внедряются скрипты.Готовый бинарник fork выходит под Linux x64 с AVX2 и glibc 2.38 или новее, а полноценный CLI на Windows доступен лишь через WSL или Docker.Lang: JavaScript https://github.com/undetectedlabs/blood-browser-stealth https://github.com/undetectedlabs/blood-browser-stealth================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/undetectedlabs/blood-browser-stealth",
+    "tg_link": "https://t.me/open_source_friend/6338",
+    "category": "Автоматизация",
+    "is_free": true,
+    "found_at": "2026-12-31T12:47:45.584145+00:00"
+  },
+  {
     "post_id": "open_source_friend/6337",
     "channel": "open_source_friend",
     "text": "fsendУтилита командной строки передаёт файлы напрямую между двумя компьютерами без аккаунта и настроек.Одна команда отправляет файл, папку или строку текста и выдаёт короткий код, который нужно сообщить получателю.На другом компьютере, где утилита уже установлена, этот код сохраняет присланное в текущую папку или в заданную.Байты идут напрямую от отправителя к получателю, ретранслятор остаётся запасным путём, а сервер не узнаёт код, имена и содержимое файлов.Lang: Go https://github.com/polius/fsend https://github.com/polius/fsend================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
