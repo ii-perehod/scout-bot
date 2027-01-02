@@ -1,5 +1,25 @@
 [
   {
+    "post_id": "open_source_friend/6342",
+    "channel": "open_source_friend",
+    "text": "rigby2dРедактор 2D-скелетной анимации для игр и кино за один шаг превращает многослойный PSD в редактируемый риг с костями, суставами, гнущимися сетками и IK.Риг анимируют с кривыми Безье и эффектом кальки, а синхрон губ строится по собственной записи речи, которую Whisper расшифровывает прямо на компьютере.Готовую анимацию выгружают в JSON или бинарный .skel с атласом текстур и подключают к игре через рантайм для Godot, Unity, Defold и других движков. Lang: JavaScript https://github.com/jaisurya-dev-art/rigby2d https://github.com/jaisurya-dev-art/rigby2d================👁  https://max.ru/black_triangle_tg News | 👁  https://max.ru/open_source_friend Soft | 👁  https://max.ru/AliExpress_Hacker Hacker",
+    "link": "https://github.com/jaisurya-dev-art/rigby2d",
+    "tg_link": "https://t.me/open_source_friend/6342",
+    "category": "Open Source",
+    "is_free": true,
+    "found_at": "2027-01-02T11:50:24.024226+00:00"
+  },
+  {
+    "post_id": "open_source_friend/6341",
+    "channel": "open_source_friend",
+    "text": "path-of-neo-decompНативный порт игры The Matrix Path of Neo с Original Xbox 2005 года, заново восстановленной в C++ и работающей на Apple Silicon без эмулятора.Из репозитория собирается игра, но для запуска потребуется собственный образ европейского PAL-диска, из которого порт читает все данные.Проект строго некоммерческий, права на игру остаются у первоначальных владельцев.Lang: C++ https://github.com/robitec97/path-of-neo-decomp https://github.com/robitec97/path-of-neo-decomp================Поддержать канал можно на  https://boosty.to/triangle_black Boosty👁",
+    "link": "https://github.com/robitec97/path-of-neo-decomp",
+    "tg_link": "https://t.me/open_source_friend/6341",
+    "category": "Бот",
+    "is_free": true,
+    "found_at": "2027-01-02T11:50:24.024177+00:00"
+  },
+  {
     "post_id": "open_source_friend/6340",
     "channel": "open_source_friend",
     "text": "TalkAliveГоворящий цифровой аватар для браузера, который в реальном времени отвечает голосом с движением губ через WebRTC.Человек открывает интерактивную сцену и говорит в микрофон, а аватар произносит ответ с эмоциями из заранее подготовленных состояний.Без GPU сцена запускается на любом ноутбуке с мультяшным аватаром, а с видеокартой от 6 ГБ доступен фотореалистичный MuseTalk на 25 кадрах в секунду.Код открыт по MIT, но лицензию весов для коммерческого использования нужно проверять отдельно.Lang: Python https://github.com/dingguoliang8-eng/TalkAlive https://github.com/dingguoliang8-eng/TalkAlive================👁  https://t.me/black_triangle_tg News | 👁  https://t.me/open_source_friend Soft | 👁  https://t.me/AliExpress_Hacker Gear | 👁  https://t.me/open_q Links",
